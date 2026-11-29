@@ -273,7 +273,8 @@
       "stop": 2.2592,
       "tp1": 2.44197,
       "tp2": 2.7814,
-      "status": "tp1"
+      "status": "tp2",
+      "fertig": true
     },
     {
       "id": "RLUSD-USDT|1H|SHORT|1795384800000|1795442400000",
