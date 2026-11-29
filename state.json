@@ -248,7 +248,8 @@
       "stop": 0.3137,
       "tp1": 0.308422,
       "tp2": 0.29862,
-      "status": "tp1"
+      "status": "tp2",
+      "fertig": true
     },
     {
       "id": "SUI-USDT|4H|SHORT|1794945600000|1795233600000",
