@@ -239,7 +239,8 @@
       "stop": 88.76,
       "tp1": 83.2475,
       "tp2": 73.01,
-      "status": "tp1"
+      "status": "tp2",
+      "fertig": true
     },
     {
       "id": "TRX-USDT|4H|SHORT|1795075200000|1795233600000",
@@ -264,7 +265,8 @@
       "stop": 0.7443,
       "tp1": 0.689595,
       "tp2": 0.588,
-      "status": "tp1"
+      "status": "tp2",
+      "fertig": true
     },
     {
       "id": "LIT-USDT|1H|LONG|1795323600000|1795446000000",
