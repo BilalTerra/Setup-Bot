@@ -227,7 +227,8 @@
       "stop": 70.267,
       "tp1": 65.21475,
       "tp2": 55.832,
-      "status": "tp1"
+      "status": "tp2",
+      "fertig": true
     },
     {
       "id": "OKB-USDT|1H|SHORT|1795093200000|1795230000000",
