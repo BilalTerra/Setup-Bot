@@ -305,7 +305,8 @@
       "stop": 64.84,
       "tp1": 69.62100000000001,
       "tp2": 78.5,
-      "status": "tp1"
+      "status": "tp1",
+      "fertig": true
     },
     {
       "id": "XSOXL-USDT|1H|SHORT|1795543200000|1795622400000",
