@@ -358,7 +358,8 @@
       "stop": 0.01495,
       "tp1": 0.016273,
       "tp2": 0.01873,
-      "status": "tp1"
+      "status": "tp1",
+      "fertig": true
     },
     {
       "id": "XNVDA-USDT|1H|LONG|1796043600000|1796122800000",
