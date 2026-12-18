@@ -478,7 +478,8 @@
       "stop": 1.0009,
       "tp1": 1.00111,
       "tp2": 1.0015,
-      "status": "offen"
+      "status": "stop",
+      "fertig": true
     }
   ]
 }
