@@ -439,7 +439,8 @@
       "stop": 0.6982,
       "tp1": 0.745835,
       "tp2": 0.8343,
-      "status": "tp1"
+      "status": "tp1",
+      "fertig": true
     },
     {
       "id": "GRVT-USDT|4H|SHORT|1795881600000|1796025600000",
