@@ -452,7 +452,8 @@
       "stop": 0.15381,
       "tp1": 0.12966,
       "tp2": 0.08481,
-      "status": "tp1"
+      "status": "tp1",
+      "fertig": true
     },
     {
       "id": "HYPE-USDT|4H|SHORT|1796328000000|1796472000000",
@@ -604,7 +605,7 @@
       "stop": 0.2338,
       "tp1": 0.247345,
       "tp2": 0.2725,
-      "status": "offen"
+      "status": "tp1"
     }
   ]
 }
