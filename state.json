@@ -568,7 +568,8 @@
       "stop": 786.9,
       "tp1": 804.435,
       "tp2": 837.0,
-      "status": "tp1"
+      "status": "tp2",
+      "fertig": true
     },
     {
       "id": "BNB-USDT|1H|SHORT|1798236000000|1798257600000",
