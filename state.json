@@ -519,7 +519,8 @@
       "stop": 45.68,
       "tp1": 40.57,
       "tp2": 31.08,
-      "status": "tp1"
+      "status": "tp1",
+      "fertig": true
     },
     {
       "id": "LIT-USDT|1H|SHORT|1797976800000|1798002000000",
